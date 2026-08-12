@@ -1,3 +1,5 @@
+
+
 <p align="center"><img src="https://laravel.com/assets/img/components/logo-laravel.svg"></p>
 
 <p align="center">
@@ -20,6 +22,22 @@ Laravel is a web application framework with expressive, elegant syntax. We belie
 - [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
 
 Laravel is accessible, yet powerful, providing tools needed for large, robust applications.
+
+## Installation
+
+1. Install dependencies:
+   ```bash
+   composer install
+   ```
+2. Copy the environment file and generate an application key:
+   ```bash
+   cp .env.testing .env
+   php artisan key:generate
+   ```
+3. Run database migrations:
+   ```bash
+   php artisan migrator
+   ```
 
 ## Learning Laravel
 
